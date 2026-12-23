@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../QuanLyTaiKhoan.DuLieu/QuanLyTaiKhoan.DuLieu.csproj" />
+  <Project Path="../QuanLyTaiKhoan.GiaoDien/QuanLyTaiKhoan.GiaoDien.csproj" />
+  <Project Path="../QuanLyTaiKhoan.NghiepVu/QuanLyTaiKhoan.NghiepVu.csproj" />
+  <Project Path="QuanLyTaiKhoan.csproj" />
+</Solution>
